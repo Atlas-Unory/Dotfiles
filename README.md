@@ -1,54 +1,54 @@
 # 🎩 Hello Stranger
 
-This are my personal dotfiles (at least some of them) for a development environment and for a good-looking desktop. You ca use both of them at the same time if you wish, or you can just chose one of them that you'd like to use and installed it.
+This are my dotfiles for a development environment and a good-looking desktop, enjoy them.
 
-## ⚙️ Development Environment
+# What are all these folders for?
 
-### About the dotfiles
+## Btop Themes foler
 
-🚨 **I only work with Linux**
+As the name suggest, is the folder where I store the themes I like to use on Btop, more will be added with the time.
 
-All my dotfiles were made to work on Linux, specifically on Arch Linux and its distributions. In case you aren't on one of these distributions, my dotfiles won't work natively 100% right off the bat. For them all to work, you'll have to manually verify which of the packages are available on your Linux distribution.
-If you are an Arch Linux user or are currently using one of its distributions. I don't have a `Install` script yet, but I will add one in the future, but I don't know when, I just know it won't be soon since I'm busy now.
+## Code Profiles
 
-## ✨ Customizing Your Distro
+This folder is where I store the `.code-profile` files for both VSCodium and VSCode, though I just use VSCodium because I don't want any of Microssoft's telemetry.
 
-### 🗚 More fonts
+## Cursors
 
-Here are some fonts I think you should install on your system.
-🚨 **This fonts are recommended only if you are on Arch Linux**
+This folder is where I keep the cursor themes I like or find interesting.
+These are all the cursors that I use
 
-Adobe source sans serif and sans fonts and CJK and emoji which cover most of Asia characters.
+All the cursors are in `.tar.gz` or `.zip` so you'll need to extract them, these cursors are:
 
-```bash
-    sudo pacman -S sudo adobe-source-han-serif-cn-fonts adobe-source-han-serif-jp-fonts adobe-source-han-serif-kr-fonts adobe-source-han-serif-otc-fonts adobe-source-han-serif-tw-fonts
-```
+| Syntax               | Description                                  |
+| -------------------- | -------------------------------------------- |
+| **Cursor Name**      | **Link**                                     |
+| Frieren Animated     | [link](https://www.gnome-look.org/p/2355662) |
+| Hatsune Miku Cursors | [link](https://www.gnome-look.org/p/2303818) |
+| Jyu chan Cursor      | [link](https://www.gnome-look.org/p/2355562) |
+| MOYASH Pixel Cursor  | [link](https://www.gnome-look.org/p/1964608) |
 
-```bash
-    sudo pacman -S adobe-source-han-sans-cn-fonts adobe-source-han-sans-jp-fonts adobe-source-han-sans-kr-fonts adobe-source-han-sans-otc-fonts adobe-source-han-sans-tw-fonts
-```
+**PS:** I may add more cursor in the future.
+**PS.2:** I was used to use GNOME in the past, but now I only use KDE.
 
-Fonts to display icons and emojis correctly
+## Fastfetch
 
-```bash
-    sudo pacman -S noto-fonts-cjk noto-fonts-emoji noto-fonts-extra
-```
+This folder store my current configuration for fastfetch.
 
-### About Fish Shell 🐟
+## Fish Shell
 
-Here are somethings about the Fish Shell configuration file:
+This folder stores the configuration and the themes I like to use on [**Fish Shell**](https://fishshell.com), which is my main shell.
 
-- The configuration file uses the default [Starship](https://starship.rs) to add icons and visual effects to the shell and help the user to see better what is happening on their terminals.
+## Fonts
 
-- Since i don't like to use things like the Kwallet on KDE to manage my SSH keys, I replaced it with [Keychain](https://github.com/danielrobbins/keychain), so, if you like to use Keychain, uncomment the lines referent to it to use it or use your preferencial method to manage your SSH keys.
+Nothing special, just the fonts I like to have on my system.
 
-- I also like to use [Bat](https://github.com/sharkdp/bat) with the Dracula theme.
+## Images
 
-- I only use NVM though the [Fisher plugin](https://github.com/jorgebucaran/nvm.fish) to mange my [NodeJS](https://nodejs.org/en) versions, but globally I only use the LTS version.
+The folder with all my images and avatars for everything.
 
-### Neovim
+## Neovim
 
-Here are a table of all my [Neovim]() plugins and its description:
+This folder stores all the plugins I like to use in Neovim, and they are these:
 
 | Plugin                  | Description                                                                                                                                                                                                                             |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -59,5 +59,18 @@ Here are a table of all my [Neovim]() plugins and its description:
 | catgoose/nvim-colorizer | A high-performance color highlighter for Neovim with no external dependencies. Written in performant Luajit. [Link](https://neovimcraft.com/plugin/catgoose/nvim-colorizer.lua/)                                                        |
 | render-markdown.nvim    | Improve viewing Markdown in Neovim. [Link](https://neovimcraft.com/plugin/MeanderingProgrammer/render-markdown.nvim/)                                                                                                                   |
 | smear-cursor.nvim       | Neovim plugin to animate the cursor with a smear effect in all terminals. [Inspired by Neovide's animated cursor](https://neovide.dev/features.html#animated-cursor). [Link](https://neovimcraft.com/plugin/sphamba/smear-cursor.nvim/) |
-| themes                  | It is just the themes I like to use, you can modifi them however you want and add more themes.                                                                                                                                          |
+| themes                  | It is just the themes I like to use, you can modify them however you want and add more themes.                                                                                                                                          |
 | visual-whitespace.nvim  | Display white space characters in visual mode, like VSCode's renderWhitespace: selection. [Link](https://github.com/mcauley-penney/visual-whitespace.nvim)                                                                              |
+
+Just to leat you know, the package manager I like to use with Neovim is [**LazyVim**](https://www.lazyvim.org).
+
+## Tmux
+
+Is where I keep my tmux configuration file.
+
+# Scripts (What are these scripts)?
+
+Which of these scripts are post-install scripts, meant to be used right after a new linux distribution installation.
+
+The main file **Install.fish** is supposed to be used only on **CachyOS**, which is my current linux distribution.
+The other scripts for the other distributions, **Debian**, **Arch Linux** can be found in the **Distros** folder.
